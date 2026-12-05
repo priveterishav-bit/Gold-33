@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Swift Pay</string>
+    <string name="prototype_badge">UI PROTOTYPE</string>
+    <string name="prototype_receipt_banner">UI PROTOTYPE — SIMULATED TRANSACTION</string>
+    <string name="prototype_footer_note">Simulated sandbox interface for UI/UX prototyping &amp; QR parsing</string>
+    <string name="cd_swift_pay_logo">Swift Pay emblem</string>
+    <string name="cd_profile">Profile and settings</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_search">Search transactions</string>
+    <string name="cd_theme_toggle">Toggle light and dark theme</string>
+    <string name="cd_torch_toggle">Toggle camera flashlight</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_qr_code">UPI QR code</string>
+</resources>

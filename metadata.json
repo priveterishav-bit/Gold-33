@@ -1,0 +1,6 @@
+{
+  "name": "Swift Pay",
+  "description": "Monochrome UPI Payment UI Prototype & QR Code Parser with live camera scanning, gallery QR upload, sandbox wallet, and 10-second receipt confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
